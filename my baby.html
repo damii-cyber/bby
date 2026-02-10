@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Existential Journey</title>
+  <style>
+    body
+ {
+      
+
+      background-color: black;
+      color: red;
+      font-family: 'Courier New', monospace;
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .hidden {
+      display: none;
+    }
+    .glow-button {
+      background-color: #111;
+      border: 2px solid red;
+      color: red;
+      padding: 20px 40px;
+      font-size: 20px;
+      cursor: pointer;
+      border-radius: 10px;
+       box-shadow: 0 0 20px red;
+      transition: box-shadow 0.3s ease;
+    }
+    .glow-button:hover {
+    
+
+      box-shadow: 0 0 40px red;
+    }
+    
+    
+    
+    .view {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      width: 100%;
+    }
+  </style>
+</head>
+<body>
+<a href="p.html" target="_blank">
+  <button class="glow-button">Enter</button>
+</body>
+ 
+<canvas id="canvas" class="hidden"></canvas>
+<script>   
+  const canvas = document.getElementById('canvas');
+  const ctx = canvas.getContext('2d');
+  canvas.width = window.innerWidth;
+  canvas.height = window.innerHeight;
+
+  function draw() {
+    ctx.fillStyle = 'black';
+    ctx.fillRect(0, 0, canvas.width, canvas.height);
+    
+    ctx.fillStyle = 'red';
+    ctx.font = '48px Courier New';
+    ctx.textAlign = 'center';
+    ctx.fillText('Existential Journey', canvas.width / 2, canvas.height / 2);
+    
+    requestAnimationFrame(draw);
+  }
+
+  draw(j); 
